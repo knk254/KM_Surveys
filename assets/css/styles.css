@@ -672,17 +672,24 @@ a.contact-detail-value:hover {
   max-height: 0;
   opacity: 0;
   visibility: hidden;
+  transform: translateY(-6px);
   border-top: 1px solid transparent;
   background-color: var(--surface);
   padding: 0 1.25rem;
   box-shadow: 0 10px 24px rgba(10, 25, 50, 0.08);
-  transition: max-height 260ms ease, opacity 220ms ease, padding 260ms ease, border-color 260ms ease, visibility 260ms ease;
+  transition: max-height 190ms cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 150ms ease-out,
+              transform 190ms cubic-bezier(0.22, 1, 0.36, 1),
+              padding 190ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 190ms ease,
+              visibility 190ms;
 }
 
 .nav-mobile.is-open {
   max-height: 520px;
   opacity: 1;
   visibility: visible;
+  transform: translateY(0);
   border-top-color: var(--border);
   padding: 0.85rem 1.25rem 1.25rem;
 }
