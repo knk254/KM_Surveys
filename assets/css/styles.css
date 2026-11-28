@@ -3,10 +3,6 @@
    Clean Corporate Navy & Steel Stylesheet
    ========================================================================== */
 
-@view-transition {
-  navigation: auto;
-}
-
 :root {
   --navy-950: #0b192c;
   --navy-900: #102542;
@@ -1629,6 +1625,10 @@ a.contact-detail-value:hover {
 
   .catalogue-row {
     padding: 1.5rem 1.25rem;
+  }
+
+  .catalogue-num {
+    display: none;
   }
 
   .experience-card,
